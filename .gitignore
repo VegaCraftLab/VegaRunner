@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.DS_Store
+*.sqlite*
+*.log
+*.lock
+*.tmp
+.env
+.env.*
+state/
+exchange/
+logs/
+backups/
+reports/
+STOP
+BUSY-*
